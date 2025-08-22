@@ -1,0 +1,113 @@
+body{
+  background-image: url(/images/unsplash-img.jpg);
+  background-size: cover;
+  height: 100vh; 
+  
+}
+
+.nav-links {
+  position: absolute;
+  top: 0;
+  right: 0;
+  padding: 20px;
+}
+
+.nav-links ul {
+  list-style: none;
+  display: flex;
+  justify-content: space-between;
+  width: 250px;
+  margin-right: 80px;
+}
+
+.nav-links li {
+  font-size: 15px;
+  margin-right: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: red;
+  font-size: 25px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.content {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 100px;
+  margin-left: 50px;
+  margin-right: 50px;
+}
+
+
+.bio {
+  width: 50%;
+  text-align: left;
+  margin-left: 10px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.bio {
+  width: 45%;
+  text-align: left;
+  font-size: 18px; 
+  margin-right: 20px; 
+}
+ 
+.letters{
+  font-weight: 20px;
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 25px;
+
+}
+
+.img {
+  width: 40%;
+  text-align: right;
+  margin-right: 18px;
+}
+
+.img img {
+  width: 80%;
+  height: auto;
+  border-radius: 15px;
+}
+
+
+h2{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 30px;
+}
+
+
+h1{
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 40px;
+}
+ 
+
+.projects {
+  font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+  font-size: 20px;
+  margin-left: 50px;
+  margin-bottom: 20px;
+
+}
+
+
+p {
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+    font-size: 25px;
+  }
+
+
+  button{
+    width: 110px;
+    height: 35px;
+    background-color: darkolivegreen;
+    color: white;
+    border-radius: 5px;
+    font: 16px sans-serif;
+  }
